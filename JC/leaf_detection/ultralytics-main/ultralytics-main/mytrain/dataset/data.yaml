@@ -1,0 +1,12 @@
+# 数据集根目录的绝对路径，确保系统能找到你的文件
+path: F:/MYWORK/program/JC/leaf_detection/ultralytics-main/ultralytics-main/mytrain/dataset
+
+# 训练和验证图片的相对路径，是基于上面 `path` 的
+train: images/train
+val: images/val
+
+# 类别数量 (Number of Classes)
+nc: 2
+
+# 类别名称列表，索引顺序必须与标注时的ID严格一致
+names: ['yellow','white']

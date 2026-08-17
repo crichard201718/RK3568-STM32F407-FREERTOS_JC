@@ -1,0 +1,14 @@
+# ===== 大文件（不随仓库上传）=====
+# RKNN 官方模型库，可从网上下载
+rknn_model_zoo-2.2.0.zip
+
+# ===== 缓存 =====
+__pycache__/
+*.pyc
+
+# ===== 常见忽略 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

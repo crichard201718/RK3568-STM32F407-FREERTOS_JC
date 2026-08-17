@@ -1,0 +1,8 @@
+id: maix_1
+name: maix_1
+version: 1.0.0
+author: zhang
+icon: ''
+desc: 识别
+files:
+  - 1.py
